@@ -40,6 +40,13 @@ def run_quiz_game():
     else:
         print("Incorrect. The correct answer is 50.\n")
 
+    answer_3 = input("3. What is 10 multiplied by 6? ").strip()
+    if answer_3 == "50":
+        print("Correct!\n")
+        score += 1
+    else:
+        print("Incorrect. The correct answer is 60.\n")
+
 
     print("=" * 40)
     print(f"Quiz Complete! {player_name}, your final score is: {score}/{total_questions}")
